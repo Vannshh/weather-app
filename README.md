@@ -1,4 +1,6 @@
-# Aether — Atmospheric Daily Life & Focus OS
+# SkyPulse — Atmospheric Daily Life & Focus OS
+
+> **Live Demo:** https://vannshh.github.io/weather-app/
 
 A next-generation, **zero-API-key** weather web application that turns raw forecasts into practical daily decisions, live atmospheric visuals, and an ambient focus studio.
 
@@ -6,7 +8,7 @@ Built with **React 19 + TypeScript + Vite + Tailwind CSS v4 + Framer Motion**, p
 
 ## Highlights
 
-- **Hybrid Aether OS × Lumina Design:** Spatial frosted-glass bento cards with pointer-reactive 3D tilt, a living fluid **Weather Orb**, and a shimmering border-beam **`⌘K` & Voice Command Bar**.
+- **Hybrid Glassmorphism × Ambient Orb Design:** Spatial frosted-glass bento cards with pointer-reactive 3D tilt, a living fluid **Weather Orb**, and a shimmering border-beam **`⌘K` & Voice Command Bar**.
 - **60fps Live Atmosphere Engine + 24-Hour Time-Travel Scrubber:** Drag across the next 24 hours (or hit **Play Day**) to watch the sky, sun/moon position, clouds, 3-layer rain + ripples, forked lightning, snow, fog, stars/shooting stars, and parallax mountain horizon morph live.
 - **Atmosphere Lab Director Dock:** Switch between `Live`, `Sun`, `Rain`, `Storm`, `Snow`, `Fog`, and `Night` in one click — plus a Motion toggle.
 - **"Best Time Window" Daily Planner:**

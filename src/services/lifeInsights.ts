@@ -613,7 +613,7 @@ export function answerWeatherQuery(
   }
 
   return {
-    category: 'Aether Insight',
+    category: 'SkyPulse Insight',
     answer: `Currently ${formatTemp(now.temperature, unit)} (${describeWeatherCode(now.weatherCode)}), ${now.humidity}% humidity, ${Math.round(now.windSpeed)} km/h wind. ${insights.briefing}`,
   };
 }

@@ -93,7 +93,7 @@ export function PostcardModal({
     // Header
     ctx.fillStyle = 'rgba(255,255,255,0.75)';
     ctx.font = '600 20px "JetBrains Mono", monospace';
-    ctx.fillText('AETHER · ATMOSPHERIC POSTCARD', 104, 128);
+    ctx.fillText('SKYPULSE · ATMOSPHERIC POSTCARD', 104, 128);
     ctx.textAlign = 'right';
     ctx.fillText(new Date().toLocaleDateString('en-US', { dateStyle: 'medium' }).toUpperCase(), W - 104, 128);
     ctx.textAlign = 'left';
@@ -166,7 +166,7 @@ export function PostcardModal({
   function handleDownload() {
     if (!dataUrl) return;
     const link = document.createElement('a');
-    link.download = `aether-${place.name.toLowerCase().replace(/\s+/g, '-')}-postcard.png`;
+    link.download = `skypulse-${place.name.toLowerCase().replace(/\s+/g, '-')}-postcard.png`;
     link.href = dataUrl;
     link.click();
   }

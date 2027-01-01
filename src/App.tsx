@@ -216,13 +216,13 @@ export default function App() {
                 <div className="w-9 h-9 rounded-2xl bg-gradient-to-br from-sky-400 via-indigo-400 to-amber-300 p-[1.5px] shadow-lg">
                   <div className="w-full h-full rounded-[14px] bg-[#0b1222] flex items-center justify-center">
                     <span className="font-display font-bold text-base bg-gradient-to-r from-sky-300 to-amber-200 bg-clip-text text-transparent">
-                      A
+                      S
                     </span>
                   </div>
                 </div>
                 <div>
                   <h1 className="font-display text-lg font-bold tracking-tight text-white leading-none">
-                    Aether
+                    SkyPulse
                   </h1>
                   <p className="text-[11px] font-mono-tech text-white/65">Atmospheric Life &amp; Focus OS</p>
                 </div>
